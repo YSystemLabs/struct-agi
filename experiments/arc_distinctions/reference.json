@@ -1,0 +1,38 @@
+{
+  "base": "YSystemLabs/struct-agi@b95d3155abcf01b00d14d7871941222bacfdd9ac",
+  "source": {
+    "training": "arcprize/ARC-AGI-2@f3283f727488ad98fe575ea6a5ac981e4a188e49/data/training",
+    "screened_with": "Bitterbot-AI/topas_DSLPv1@4a035ba0f71ad542eeef957764e176fa7e8ee57e/data/arc-agi_training_challenges.json",
+    "mirror_blob": "15e27ccbefa24b6651c5f1a273f3355a670344da",
+    "official_prior_round": 58,
+    "current_official_spot_checked": 27
+  },
+  "conceptarc": "victorvikram/ConceptARC@0e67da6af879e4bad3d7cd3c196e8d551b445725",
+  "results": {
+    "data/split.json": "a4555b3df8c6d2f0be7c4a276a1e25c8ca71ee82f9904de9738636120831bb07",
+    "dev2.json": "3863388fd56cc78a9cfc046113736e300ec9f73e0ed3e9b9a124a08cfdb630a8",
+    "confirm.json": "19c43251dd6aa411f2334078eb0575eea42d34c1143fd48b6f5624f21c32caae",
+    "composition.json": "2a7f4ad959ba94072f36dec416b0290471e14f32d82812577e948f3afa00f307",
+    "boundary.json": "c8bb84bad93fe3b33e9b248b7ef90c7d4056df411bfb0bd1c12c37fc1f96584d",
+    "crop.json": "4aea6640ac4ceaf463b60ce2451cb7d060b3547a2f03f578ef46d242a48af3c6",
+    "rotation.json": "faa590dc93567c89fae4e2be56444fdb84150d607b2805b3defc2591be70ffc7",
+    "extra/concept.json": "ae7b7050e02dc55b884f2d535ecb16d9c7a5daeebac0c444e2739bafb29bb940",
+    "extra/generated.json": "b983a8b17c8333d3dc3516cd3ecc635852566a0f3310ec12127352247af4d703",
+    "extra/confirm-guard.json": "209da2c24351a064d8039b50315f3ecd0d9189fb0f9fc87181a12909f1e52f18",
+    "extra/concept-guard.json": "9252b863391ac5c4287d9e72c886683c24bcf08c9b7ec5ab51550f13d6666d74",
+    "extra/generated-guard.json": "965f4995ab44b01a808d951e71d2a5fd4966dda6671b258338138314457891ef",
+    "extra/shifted-guard.json": "d8feb2d6de2b620cedcff133d1aba0e4f3e32e9a4888ef9db379c531689e97ce",
+    "dev2-score.json": "b3fd10f61feb4e44b2af31a2449289d881f8b1663e97fded941c5ff5a381c561",
+    "confirm-score.json": "974b2f41d122c37646be9326512cdf9b9f7e1aeee332ebef197d109e3676c7b3",
+    "composition-score.json": "6fa8046749096c1512d4b9eceb5a8808e3ec32081e92d167201fe6472b2fd540",
+    "boundary-score.json": "1b595a539fda39d7ef336d6d0ce998b0d9490c1358b686e96928f98fed36954e",
+    "crop-score.json": "8e89f215c028b2d6cca2ababd494ce5f9c88a2f35905bf59e70955ef703d46cd",
+    "rotation-score.json": "2d1bf5b4cf2c48df6273a54a2f943a978fbb72dc0f5b82d91d5c664b213f8904",
+    "replay.json": "429c7872c3a26671873913863863446c14b813500fbf14111a904ff5dfde3d59",
+    "replay-score.json": "bd40c48f3d6a23ad66023880b043eebceedb5444eb905caee9c1e882fd330642",
+    "extra/transfer-score.json": "015c52e5f55d19f4ee84119eaead54cf90ce887bc024bd203ba8ff04c822b7b5",
+    "extra/guard-score.json": "fe7b9cb831c07b5b480a2e8bf812aafd240b66bb020ecb11a1cb5861f239b39a",
+    "extra/veto.json": "f302fc289573a2b6e53069b22ad757255ae4ce78fc639e391fd27125afef3df4",
+    "extra/veto-score.json": "166c39fa4201ad19d5a55cd23042ba8b337ac4c6740c6f6cac94708ac4b17808"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "primary_tasks": [
+    "05f2a901",
+    "25ff71a9",
+    "5168d44c",
+    "a1570a43",
+    "dc433765",
+    "f3e62deb",
+    "63613498",
+    "1cf80156",
+    "2c0b0aff",
+    "2dc579da",
+    "358ba94e",
+    "72ca375d",
+    "8efcae92",
+    "be94b721",
+    "ce602527",
+    "e50d258f"
+  ],
+  "reserve_tasks": [
+    "1f85a75f",
+    "23b5c85d",
+    "642d658d",
+    "7bb29440",
+    "9ba4a9aa",
+    "c909285e",
+    "cd3c21df",
+    "d9fac9be",
+    "da6e95e5"
+  ],
+  "explicit_exclusions": [
+    "695367ec",
+    "445eab21",
+    "1190e5a7"
+  ]
+}

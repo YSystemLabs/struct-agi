@@ -8,3 +8,16 @@
 - [softWTA_softHebb_minimal_validation](softWTA_softHebb_minimal_validation/SoftWTA%20关系原型发现最小验证实验.md) 记录并行自动对象发现路线的分层最小验证草案；当前仍属于工作中探索文档，不是冻结实验包，也没有 canonical report/manifest 要求。
 - 对已经冻结协议的实验包，结果产物应收敛到单一 canonical report，并配套 provenance manifest；避免同一版本号下并列保留多个不同命名的“正式结果”文件。
 - `phase1/scripts/` 继续保留工程工具、阶段性辅助脚本与并行探索路线；并非所有脚本目录内容都具有正式实验规范地位。
+
+
+## 第一阶段 ARC 研究
+
+[研究原则与复现入口](../docs/arc-research.md) 说明样本之间的关系、评分口径和后续问题。每轮只维护一份结果说明，对应的版本清单保存数据来源和复跑摘要。
+
+| 实验 | 结果说明 | 版本清单 |
+| --- | --- | --- |
+| 可撤销重写与交互对照 | [Bridge](arc_bridge/README.md) | [snapshot.json](arc_bridge/snapshot.json) |
+| 组合概念能否跨题迁移 | [P1 与 E1](arc_concept_discovery/docs/results.md) | [reference.json](arc_concept_discovery/reference.json) |
+| 对象、远距关系与适用条件 | [D1 与后续诊断](arc_distinctions/docs/findings.md) | [reference.json](arc_distinctions/reference.json) |
+
+从仓库根目录执行 `python3 experiments/check_arc.py`，检查三组实验的样本边界、数据版本、冻结文件和单元测试。依赖见 [requirements.txt](arc_distinctions/requirements.txt)。

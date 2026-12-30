@@ -1,0 +1,19 @@
+{
+  "base": "YSystemLabs/struct-agi@b95d3155abcf01b00d14d7871941222bacfdd9ac",
+  "training": "arcprize/ARC-AGI-2@f3283f727488ad98fe575ea6a5ac981e4a188e49/data/training",
+  "screened_with": "Bitterbot-AI/topas_DSLPv1@4a035ba0f71ad542eeef957764e176fa7e8ee57e/data/arc-agi_training_challenges.json",
+  "mirror_blob": "15e27ccbefa24b6651c5f1a273f3355a670344da",
+  "expected": {
+    "arc/cohort.json": "4c670bd8376d3fb4853086b62f008ab7d29f2972e6712008693a15ff3ef3d491",
+    "library.json": "d14c2e86d1b016ef5d4d5ce9dc8f1958f1a346320d9c073c2fab6aa7c72c4276",
+    "arc-predictions.json": "a06c4dd5f91dd659d2e397d343667285693ddca2b9f6a25b85804968f61d44da",
+    "control-predictions.json": "25d0327d88e8d65d67e0d93d39ce0212fc67944f5162113d36f67d43a87ed841",
+    "arc-scores.json": "abf480bb9a5512ba7ac925efe901524e9a95b9a7b3c95490ffdcc798e7073176",
+    "control-scores.json": "3331bd8276191f7acd6fcfa750bf1ce13fcb664f5acdadab1370f3e820b3f10a",
+    "exploratory/arc-predictions.json": "ee7d3ba87f1778f851acaf46dd9fd5ce1735c798b08d2ccc88c5e20c235c831a",
+    "exploratory/control-predictions.json": "83e6f87ee45ebc592ff59257b4d196b8a34cc337bace821bcf2854b8f3a71826",
+    "exploratory/fresh-predictions.json": "0d09ad9a301f91c7adbd56d8cbd898fb3636829a441f03c410ff2cd97e9d4984",
+    "exploratory/evidence.json": "5d5b632b2c94639b1a887f5c209045a14a3a5e601e2e8b98209a1e12de0123b7"
+  },
+  "official_tasks_confirmed": 58
+}

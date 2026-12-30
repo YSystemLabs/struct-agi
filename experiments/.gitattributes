@@ -1,0 +1,2 @@
+# Keep the frozen study documents and source hashes reproducible on Windows.
+arc_*/** text eol=lf

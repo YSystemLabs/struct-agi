@@ -2,6 +2,8 @@
 
 **结构主义人工智能**——探索一种以显式结构发现、保持与压缩为核心的学习范式。
 
+**第一阶段研究进展（2026-12-30）**　[ARC 对象、关系与概念边界](docs/arc-research.md) 汇总了三轮实验、正反结果和复现方法。ARC2 训练集内留出的 520 题中，固定对象方案答对 50 题，开放分组和远距关系后答对 65 题。实验与下方 Step 1、Step 2 的基线分开维护，尚未接入默认求解器。
+
 ## 核心主张
 
 > 学习的核心问题，是如何从原始数据中抽取并保持那些对任务成立真正关键的结构。
@@ -20,26 +22,31 @@
 
 **渐进增长**：知识状态 $K_t$ 随任务经验积累，按需扩展，通过三阶段改写（假设折叠 → 别名消除 → 死知识冻结）保持复杂度受控。
 
-**当前进展**：Step 1 已作为最小闭环基线冻结；Step 2 已完成到“冻结边界 + 明确移交”的验收口径。当前稳定结果为：Step 2a 在 Copy1-6 与 Center1-6 上达到 8/12、按“有条件通过”接受；Step 2b 在新增四个概念组上达到 MoveToBoundary 3/6、ExtendToBoundary 2/6、ExtractObjects 2/6，并将 CleanUp 冻结为未收口能力缺口。当前工程状态已进入 Step 3A 准备阶段，即先处理 Step 2 显式移交的残差能力，再进入正式增长实验。
+**主线基线**　Step 1 已冻结。Step 2a 在 Copy1-6 与 Center1-6 上达到 8/12，按“有条件通过”接受。Step 2b 在新增四个概念组上达到 MoveToBoundary 3/6、ExtendToBoundary 2/6、ExtractObjects 2/6，并将 CleanUp 记录为尚未解决的能力缺口。Step 3A 将先处理 Step 2 移交的剩余问题，再进入正式增长实验。
 
 **理论与实验包说明**：Phase 1 的 Step 1/2 工程工作先形成了当前单任务基线；根目录下的 [可组合信息论](docs/draft/可组合信息论.md) 是对这些工程实践的后续理论综合。当前已整理成可复现实验包的是 [experiments/multi_preorder_minimal_validation](experiments/multi_preorder_minimal_validation/多预序对象发现最小验证实验.md)，但它目前只应视为理论启发下的探索性最小验证包，用于筛选多预序路线是否值得继续保留，而不应视为主理论的正式 Phase A 实验包。并行的自动对象发现探索还包括 [experiments/softWTA_softHebb_minimal_validation/SoftWTA 关系原型发现最小验证实验.md](experiments/softWTA_softHebb_minimal_validation/SoftWTA%20关系原型发现最小验证实验.md)；[phase1/docs/structure-miner](phase1/docs/structure-miner/README.md) 仅保留旧实验路线的 brainstorming 补充，不作为正式理论或正式实验指导。
 
 ## 项目结构
 
 ```text
-structuralist-agi/
+struct-agi/
 ├── README.md                     # 本文件
 ├── docs/
+│   ├── arc-research.md           # 三轮 ARC 实验的研究原则、结果与复现入口
 │   └── draft/
 │       └── 可组合信息论.md        # 后续形成的理论纲领草案
 ├── experiments/
+│   ├── check_arc.py              # 一次检查三组 ARC 实验
+│   ├── arc_bridge/               # 可撤销重写、裁剪组合与交互对照
+│   ├── arc_concept_discovery/    # 概念生成与跨题迁移
+│   ├── arc_distinctions/         # 条件程序、对象划分和方向关系
 │   ├── multi_preorder_minimal_validation/
-│       ├── 多预序对象发现最小验证实验.md
-│       ├── 多预序对象发现最小验证实验报告-0v1.md
-│       ├── appendix_a_tasks.v0_9.json
-│       ├── appendix_b_config.v0_9.json
-│       ├── validation_report.v0_9.json
-│       └── validation_manifest.v0_9.json
+│   │   ├── 多预序对象发现最小验证实验.md
+│   │   ├── 多预序对象发现最小验证实验报告-0v1.md
+│   │   ├── appendix_a_tasks.v0_9.json
+│   │   ├── appendix_b_config.v0_9.json
+│   │   ├── validation_report.v0_9.json
+│   │   └── validation_manifest.v0_9.json
 │   └── softWTA_softHebb_minimal_validation/
 │       ├── SoftWTA 关系原型发现最小验证实验.md
 │       └── 和multi-preder方法的关系.md
@@ -76,7 +83,7 @@ structuralist-agi/
 | [Step 2b 实验与验收报告](phase1/docs/step2/Step2b实验与验收报告-0v1.md) | Step 2b 的实验设置、冻结边界、全量回归与验收结论 |
 | [Phase 1 README](phase1/README.md) | 目录约定、脚本用法、本地预览方法 |
 
-## 当前结论
+## Step 2 冻结结论
 
 截至 2026-04-06，项目最重要的阶段性结论是：Step 2 已经把单任务求解器推进到可冻结、可审计、可批量回归的稳定基线。当前 36 个训练任务的全量回归结果为 15/36 exact，且已知成功样例无回退；与此同时，Copy3-6、部分 ExtendToBoundary 残差与 CleanUp 缺口已经被明确登记为 Step 3A 输入，而不是继续回流 Step 2 做边界蔓延式修补。
 
