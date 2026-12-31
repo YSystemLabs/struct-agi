@@ -19,5 +19,9 @@
 | 可撤销重写与交互对照 | [Bridge](arc_bridge/README.md) | [snapshot.json](arc_bridge/snapshot.json) |
 | 组合概念能否跨题迁移 | [P1 与 E1](arc_concept_discovery/docs/results.md) | [reference.json](arc_concept_discovery/reference.json) |
 | 对象、远距关系与适用条件 | [D1 与后续诊断](arc_distinctions/docs/findings.md) | [reference.json](arc_distinctions/reference.json) |
+| 关系生成、解释分歧与规则修复 | [G3 至 A10](arc_growth/docs/results.md) | [reference.json](arc_growth/reference.json) |
+| 真实反馈、相对改写与双动作检验 | [F1 至 F7](arc_feedback/docs/results.md) | [reference.json](arc_feedback/reference.json) |
 
-从仓库根目录执行 `python3 experiments/check_arc.py`，检查三组实验的样本边界、数据版本、冻结文件和单元测试。依赖见 [requirements.txt](arc_distinctions/requirements.txt)。
+从仓库根目录执行 `python3 experiments/check_arc.py`，检查五组实验的样本边界、数据版本、冻结文件和单元测试。离线检查只需要 [NumPy 与 SciPy](arc_distinctions/requirements.txt)。实际运行交互环境还需要 [F1 至 F7 的依赖](arc_feedback/requirements.txt)和固定版本的本地输入。
+
+已有完整输出时，可传入 `--growth-evidence` 或 `--feedback-evidence`，各自指向对应实验生成的 evidence 目录。两个选项可同时使用。原始题库、环境脚本、逐题输出和报告副本均留在仓库之外。

@@ -1,0 +1,164 @@
+{
+  "game": "pb01",
+  "prefix": [
+    [
+      4,
+      -1,
+      -1
+    ],
+    [
+      3,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      4,
+      -1,
+      -1
+    ],
+    [
+      3,
+      -1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      -1
+    ]
+  ],
+  "new_screen": true,
+  "actions": [
+    {
+      "action": [
+        3,
+        -1,
+        -1
+      ],
+      "edits": [
+        {
+          "colors": [
+            7,
+            15
+          ],
+          "count": 64,
+          "reference": 60,
+          "anchor": [
+            40,
+            48
+          ],
+          "support": 4,
+          "first_rc": [
+            40,
+            40
+          ],
+          "last_rc": [
+            47,
+            47
+          ]
+        },
+        {
+          "colors": [
+            15,
+            7
+          ],
+          "count": 64,
+          "reference": 60,
+          "anchor": [
+            40,
+            48
+          ],
+          "support": 4,
+          "first_rc": [
+            40,
+            48
+          ],
+          "last_rc": [
+            47,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "action": [
+        2,
+        -1,
+        -1
+      ],
+      "edits": [
+        {
+          "colors": [
+            7,
+            15
+          ],
+          "count": 64,
+          "reference": 62,
+          "anchor": [
+            47,
+            48
+          ],
+          "support": 6,
+          "first_rc": [
+            48,
+            48
+          ],
+          "last_rc": [
+            55,
+            55
+          ]
+        },
+        {
+          "colors": [
+            15,
+            7
+          ],
+          "count": 64,
+          "reference": 60,
+          "anchor": [
+            40,
+            48
+          ],
+          "support": 6,
+          "first_rc": [
+            40,
+            48
+          ],
+          "last_rc": [
+            47,
+            55
+          ]
+        }
+      ]
+    }
+  ],
+  "difference_pixels": 128,
+  "relative": {
+    "both": true,
+    "contrast": true
+  },
+  "origin": {
+    "both": false,
+    "contrast": false
+  }
+}
